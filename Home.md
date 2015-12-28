@@ -7,7 +7,6 @@ Esempio Utilizzo:
 `$errore="";`
 
 `require_once('php_validate.php');`
-
 `$cap=valida_input( array(`
     `"origine"=>"post",`
     `"campo"=>"cap",`
